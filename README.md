@@ -85,7 +85,7 @@ Odontologia San Miguel is an integrated software platform that manages all aspec
 
 For detailed information about the system architecture, features, and technical specifications, please refer to:
 
-- **[DESIGN.md](DESIGN.md)** - Comprehensive design document with full technical specifications
+- **[DESIGN.md](DESIGN.md)** - Comprehensive design document covering all system modules, technical architecture, security framework, compliance requirements, and implementation roadmap. This document is intended for developers, architects, and stakeholders involved in system planning and development.
 
 ## Getting Started
 
